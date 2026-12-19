@@ -1,4 +1,4 @@
-# HyperOS Leica Camera for Xiaomi 12 Pro (zeus) - ROM integration
+# HyperOS Leica Camera for Xiaomi 12T Pro (diting) - ROM integration
 
 Prebuilt files to ship the patched HyperOS Camera 6.7 (Leica Authentic style, full Leica watermark, 0.6x, 2x/5x tele,
 up to 60x zoom, 1080p 60 FPS, portrait, beautify) inside an AOSP based Android 17 ROM
@@ -11,15 +11,15 @@ https://github.com/yildizahmet033-commits/zeus-hyperos-leica-camera (release v2.
 
 Local manifest:
 
-    <project path="vendor/xiaomi/leicacamera-zeus" name="yildizahmet033-commits/android_vendor_xiaomi_leicacamera-zeus" remote="github" revision="main" />
+    <project path="vendor/xiaomi/leicacamera-diting" name="mohammadnt/android_vendor_xiaomi_leicacamera-diting" remote="github" revision="main" />
 
-device.mk (before `vendor/xiaomi/zeus/zeus-vendor.mk`, so the 60x camx settings win):
+device.mk (before `vendor/xiaomi/diting/diting-vendor.mk`, so the 60x camx settings win):
 
-    $(call inherit-product, vendor/xiaomi/leicacamera-zeus/leicacamera.mk)
+    $(call inherit-product, vendor/xiaomi/leicacamera-diting/leicacamera.mk)
 
 BoardConfig.mk:
 
-    include vendor/xiaomi/leicacamera-zeus/BoardConfig.mk
+    include vendor/xiaomi/leicacamera-diting/BoardConfig.mk
 
 ## Credits
 

@@ -1,1 +1,1 @@
-BOARD_VENDOR_SEPOLICY_DIRS += vendor/xiaomi/leicacamera-zeus/sepolicy/vendor
+BOARD_VENDOR_SEPOLICY_DIRS += vendor/xiaomi/leicacamera-diting/sepolicy/vendor

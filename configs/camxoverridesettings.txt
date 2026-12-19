@@ -1,5 +1,5 @@
 # L2 setting file
-multiCameraLogicalXMLFile=zeus.xml
+multiCameraLogicalXMLFile=diting.xml
 
 # Camera Log
 logInfoMask=0x10098
